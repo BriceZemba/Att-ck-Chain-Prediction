@@ -4,13 +4,12 @@ This project implements a predictive model for cyber attack sequences using a Tr
 
 ## Project Structure
 
-- `model.py`: PyTorch implementation of the Transformer Encoder model.
-- `extract_sequences.py`: Script to extract real attack sequences from MITRE STIX data.
-- `generate_synthetic_data.py`: Augments the dataset with realistic phase-based sequences.
-- `knowledge_graph.py`: Integrates predictions with a CTI Knowledge Graph for context.
-- `visualize_results.py`: Generates evaluation plots.
-- `attack_transformer.pth`: Trained model weights.
-- `vocab.json`: Mapping of techniques to token IDs.
+- `scripts/model.py`: PyTorch implementation of the Transformer Encoder model.
+- `scripts/extract_sequences.py`: Script to extract real attack sequences from MITRE STIX data.
+- `scripts/generate_synthetic_data.py`: Augments the dataset with realistic phase-based sequences.
+- `scripts/knowledge_graph.py`: Integrates predictions with a CTI Knowledge Graph for context.
+- `scripts/visualize_results.py`: Generates evaluation plots.
+- `data/vocab.json`: Mapping of techniques to token IDs.
 
 ## How to Run
 
